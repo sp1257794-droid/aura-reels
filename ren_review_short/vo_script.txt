@@ -1,0 +1,37 @@
+# Voiceover Script (Optional Swap-In for ren_review_short.mp4 — 22.5s @ 24 fps)
+
+[0.20s - 2.30s] (Calm, warm voice)
+"She used to say..."
+
+[2.50s - 3.70s] (Gentle, nostalgic)
+"I had kind eyes."
+
+[3.85s - 4.75s] (Whispered promise)
+"Wait for me."
+
+[4.95s - 6.60s] (Sudden cold gravel — thunder crack!)
+"Until that night."
+
+[7.20s - 8.00s] (Breathless gasp)
+"They took her."
+
+[8.25s - 10.90s] (Low, muffled underwater echo over heartbeat)
+"I couldn't stop them."
+
+[11.20s - 12.30s] (Rising fury)
+"So I swore..."
+
+[12.55s - 14.65s] (Deep, menacing warlord voice)
+"No one else dies."
+
+[14.95s - 16.50s] (Panicked soldier yelling)
+"Kill him!"
+
+[16.70s - 18.70s] (Terrified shouting)
+"Stay back!"
+
+[18.90s - 19.60s] (Final echoing line)
+"They heard her."
+
+[19.95s - 22.00s] (Silence + bronze bell toll)
+"Part 2?"
