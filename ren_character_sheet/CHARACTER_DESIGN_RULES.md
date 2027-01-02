@@ -2,20 +2,22 @@
 
 Every future character, scene, and keyframe in the **Ren / Dark Knight** project MUST obey these rules strictly:
 
-1. **Universal Body Shape (All Characters):**
-   - Every adult villager, baker, merchant, farmer, female lead, prince, and guard uses **the exact same sculpted blocky R6 body shape** as approved **Ren** (`ren_target_town_1798817217382.jpg`).
-   - Exact same **head-to-body ratio** (~1 : 2.3–2.5 total height), rounded-square smooth beveled head, thick blocky torso & legs, puffed cloth-creased sleeves with elbow folds, sculpted layered cloth hems, draped wrinkles, and volumetric curved anime hair locks.
-   - **NEVER** revert to stiff flat Lego boxes, sharp wireframe hair needles, or mismatched realistic/skinny bodies.
+1. **Art Style — Clean 3D Animated (NOT Photorealistic / AI-Looking):**
+   - Clean crisp **Roblox Studio / Blender Cycles 3D animation** look — matching the stylized animated feel of the reference video (`ref_1.2.jpg`).
+   - **Smooth matte-satin stylized materials** with bold clean sculptural cloth folds, crisp beveled blocky R6 arms/legs, chunky smooth sculpted anime hair locks with clean glossy sheen.
+   - **Flat crisp 2D-painted anime decal faces** on smooth rounded-square Roblox heads (bold dark upper lashes, vibrant jewel-like glossy irises, tiny clean line mouth, minimal/no nose bridge).
+   - **NEVER** use photorealistic skin pores, fleshy lips, noisy burlap/wool macro fuzz, hyper-grained leather, or fuzzy fibrous wig hair.
 
-2. **Children (`Chhote Bacche`) Scaling Rule:**
-   - Keep the **EXACT SAME head-to-body ratio and blocky R6 silhouette** as adults (uniform scale ~65%–70% of adult height — no distorted bobblehead, no thin realistic child proportions).
-   - Read unmistakably as young kids through **subtle age cues only**: shorter overall height, softer slightly rounder cheeks, wider innocent glossy eyes, shorter/softer messy hair, slightly looser kid-sized tunic/scarf/sleeves, and smaller boots.
+2. **Universal Body Shape, Distinct Villager Faces:**
+   - **All characters** (adults & kids) share the **EXACT same blocky R6 body shape & head-to-body ratio** (~1 : 2.4).
+   - **Villagers MUST NEVER look like Ren's clone!** Every villager/side character must have a **unique face, eye color, eye shape, brow shape, age, hairstyle, hair color, and expression** (e.g. mustachioed jolly baker w/ hazel eyes & ginger hair, calm straw-hat farmer, distinct village girl, stern prince, etc.).
 
-3. **Approved Baseline World & Hero:**
-   - Town/crowd/battlefield baseline locked to **`dark_knight_v4_ren/`** (`p1` & `p2` hero swapped to `Ren`, `p3–p6` untouched `v4` storm & manga panels).
-   - Branding watermark: `@REN_STUDIO` (never `@tsumazi`).
+3. **Children (`Chhote Bacche`) Scaling Rule:**
+   - Keep the **EXACT SAME head-to-body ratio and blocky R6 silhouette** as adults (uniform ~65%–70% height — no distorted bobblehead, no thin realistic child proportions).
+   - Show youth clearly through **bigger innocent anime decal eyes, softer simple kid expressions, shorter messy hair, loose kid-sized tunic/scarf, and tiny boots**.
 
-4. **Hero (`Ren`) Visual Identity:**
-   - Volumetric layered swept espresso-brown anime hair (no bright orange stripes).
-   - Glossy amber-gold eyes with soft upper eyelid shading, subtle warm cheek blush, gentle calm expression by default.
-   - Draped thick folded burnt-amber wool scarf over forest-emerald V-laced tunic with thin cream/gold hem trim, puffed creased cream R6 sleeves, weathered brown leather belt with brass buckle, dark trousers, folded brown boots.
+4. **Hero (`Ren`) Visual Identity & Baseline:**
+   - Chunky layered swept espresso-brown stylized anime hair (no bright orange stripes).
+   - Crisp flat 2D anime decal face with glossy golden-amber half-lidded eyes, dark upper lashes, tiny gentle smile.
+   - Bold-folded smooth matte burnt-amber scarf over dark forest-emerald tunic with clean cream/gold hem trim, wide smooth puffed cream R6 sleeves, simple clean brown belt w/ gold buckle, dark trousers, smooth brown boots.
+   - World baseline locked to **`dark_knight_v4_ren/`**; watermark `@REN_STUDIO` (never `@tsumazi`).
